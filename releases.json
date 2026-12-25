@@ -120,8 +120,8 @@
         "支持安装后通过 Ed25519 离线证书激活，全流程无需连接互联网。"
       ],
       "available": true,
-      "version": "2.1.1.1119",
-      "tag": "v2.1.1.1119",
+      "version": "2.1.1.1120",
+      "tag": "v2.1.1.1120",
       "installerVersion": "2.1.1.1113",
       "installerTag": "v2.1.1.1113",
       "bootstrapper": null,
@@ -135,12 +135,12 @@
       ],
       "totalSize": 703421070,
       "patch": {
-        "filename": "DigiSOP-2.1.1.1119-windows-x64-cpu-patch.zip",
-        "url": "https://github.com/ph1bo/DigiSOP-Releases/releases/download/v2.1.1.1119/DigiSOP-2.1.1.1119-windows-x64-cpu-patch.zip",
-        "size": 10920976,
-        "sha256": "4044e7d50975e2631f91713acbf88d033c3f2658c78c1356cf4340520276bdd4",
-        "version": "2.1.1.1119",
-        "tag": "v2.1.1.1119"
+        "filename": "DigiSOP-2.1.1.1120-windows-x64-cpu-patch.zip",
+        "url": "https://github.com/ph1bo/DigiSOP-Releases/releases/download/v2.1.1.1120/DigiSOP-2.1.1.1120-windows-x64-cpu-patch.zip",
+        "size": 10926770,
+        "sha256": "3e3eea63a165515f097dba32f0c97213e6a8f36c1db01496be55e74ac8d563f9",
+        "version": "2.1.1.1120",
+        "tag": "v2.1.1.1120"
       }
     }
   }
