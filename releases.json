@@ -2,10 +2,10 @@
   "schema": 2,
   "repo": "ph1bo/DigiSOP-Releases",
   "releasesUrl": "https://github.com/ph1bo/DigiSOP-Releases/releases",
-  "version": "2.1.1.1119",
-  "tag": "v2.1.1.1119",
+  "version": "2.1.1.1120",
+  "tag": "v2.1.1.1120",
   "publishedAt": "2026-12-25",
-  "notes": "DigiSOP v2.1.1.1119：彻底解决多目标密集场景（如 40–60 个罐头同框）虚拟相机从 13 FPS 暴跌至 5 FPS 卡顿问题——重写 CountIdentityGuard 标量几何距离（快 35 倍）、向量化重叠判定（快 60 倍）、缓存背景槽位与节流静态补丁缩放，并将本地视频软解线程自适应提至 4 线程。",
+  "notes": "DigiSOP v2.1.1.1120：优化 AI 预标注动效与视觉思考模型出框能力——以四色流转高斯内光晕与对角微粒波替换旧闪光线扫（覆盖缩略图与主画布）；将 VLM 预标注 max_tokens 提至 20K（20480）并将目标检测超时下限提至 120s，补齐 HTTP 400 上限自动降档与思考截断报错提示。",
   "source": "same-origin-releases",
   "syncError": false,
   "platforms": {
@@ -21,8 +21,8 @@
         "海康 USB3 相机免单独装 MVS，授权证书仅限本机离线校验。"
       ],
       "available": true,
-      "version": "2.1.1.1119",
-      "tag": "v2.1.1.1119",
+      "version": "2.1.1.1120",
+      "tag": "v2.1.1.1120",
       "installerVersion": "2.1.1.1115",
       "installerTag": "v2.1.1.1115",
       "bootstrapper": null,
@@ -36,12 +36,12 @@
       ],
       "totalSize": 421934287,
       "patch": {
-        "filename": "DigiSOP-2.1.1.1119-macos-arm64-patch.zip",
-        "url": "https://github.com/ph1bo/DigiSOP-Releases/releases/download/v2.1.1.1119/DigiSOP-2.1.1.1119-macos-arm64-patch.zip",
-        "size": 11104926,
-        "sha256": "29065d92e964e2062b5f292fe3a77d6f7c7876e576265ae1a7cf18aaf22bfe8e",
-        "version": "2.1.1.1119",
-        "tag": "v2.1.1.1119"
+        "filename": "DigiSOP-2.1.1.1120-macos-arm64-patch.zip",
+        "url": "https://github.com/ph1bo/DigiSOP-Releases/releases/download/v2.1.1.1120/DigiSOP-2.1.1.1120-macos-arm64-patch.zip",
+        "size": 10984505,
+        "sha256": "1475b9e119851b96ae4f7d82a716e0f84889ecda58dd2c59183e765e5ebce635",
+        "version": "2.1.1.1120",
+        "tag": "v2.1.1.1120"
       }
     },
     "windows-x64-cuda": {
@@ -56,8 +56,8 @@
         "离线安装包内置 VC++ 2015–2022、WebView2 与海康 MVS 运行库，按 ≤ 1.5 GiB 分卷（.exe + .bin）置于同目录安装。"
       ],
       "available": true,
-      "version": "2.1.1.1119",
-      "tag": "v2.1.1.1119",
+      "version": "2.1.1.1120",
+      "tag": "v2.1.1.1120",
       "installerVersion": "2.1.1.1113",
       "installerTag": "v2.1.1.1113",
       "bootstrapper": {
@@ -100,12 +100,12 @@
       ],
       "totalSize": 5314844999,
       "patch": {
-        "filename": "DigiSOP-2.1.1.1119-windows-x64-cuda-patch.zip",
-        "url": "https://github.com/ph1bo/DigiSOP-Releases/releases/download/v2.1.1.1119/DigiSOP-2.1.1.1119-windows-x64-cuda-patch.zip",
-        "size": 10920965,
-        "sha256": "1ab1f26e1d0c7d55fdee31b6de7f783dc469e6f138b3f3a29ea09773a70df8b6",
-        "version": "2.1.1.1119",
-        "tag": "v2.1.1.1119"
+        "filename": "DigiSOP-2.1.1.1120-windows-x64-cuda-patch.zip",
+        "url": "https://github.com/ph1bo/DigiSOP-Releases/releases/download/v2.1.1.1120/DigiSOP-2.1.1.1120-windows-x64-cuda-patch.zip",
+        "size": 10926777,
+        "sha256": "5a3d1acd9d57a66297c2c85fecc1c88ad4ad40acec067844b24200cd97b204ee",
+        "version": "2.1.1.1120",
+        "tag": "v2.1.1.1120"
       }
     },
     "windows-x64-cpu": {
