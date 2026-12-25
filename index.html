@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DigiSOP — 每一道工序，皆清晰可验</title>
+  <meta name="description" content="DigiSOP 是鼎捷数智面向制造产线工控机打造的离线工业视觉 SOP 合规检测桌面软件。无需编写代码，将纸面作业指导书转化为实时光学防呆节拍，现场防漏装、防错序、防缺件、读仪表。" />
+  <meta name="theme-color" content="#000000" />
+  <meta property="og:title" content="DigiSOP — 每一道工序，皆清晰可验" />
+  <meta property="og:description" content="将产线 SOP 转化为实时光学核验。不写代码，断网本地运行，支持 macOS Apple Silicon 与 Windows x64。" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" href="assets/digisop-icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至正文内容</a>
+
+  <!-- Global Apple-Style Minimal Top Bar -->
+  <header class="site-header" id="site-header">
+    <div class="nav-shell">
+      <a class="brand" href="#top" aria-label="DigiSOP 首页">
+        <img src="assets/digiwin-logo.png" alt="鼎捷数智" width="92" height="17" />
+        <span class="brand-name">DigiSOP</span>
+      </a>
+
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#why-sop">行业价值</a>
+        <a href="#live-workbench">实时演练</a>
+        <a href="#software-ui">真实软件</a>
+        <a href="#cases">行业案例</a>
+        <a href="#architecture">离线底座</a>
+      </nav>
+
+      <div class="nav-right">
+        <a class="nav-pill" href="#download" id="nav-download-btn">下载</a>
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          type="button"
+          aria-label="打开导航菜单"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Fullscreen Quiet Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" hidden>
+    <nav class="mobile-drawer-nav" aria-label="移动端导航">
+      <a href="#why-sop">行业价值</a>
+      <a href="#live-workbench">实时演练</a>
+      <a href="#software-ui">真实软件</a>
+      <a href="#cases">行业案例</a>
+      <a href="#architecture">离线底座</a>
+      <a href="#download">下载 DigiSOP</a>
+    </nav>
+    <p class="mobile-drawer-meta" id="mobile-ver-meta">v2.1.1.1119 · 断网本地运行</p>
+  </div>
+
+  <main id="main-content">
+    <!-- SECTION 1 · HERO (Apple Dark Keynote — Scroll-Driven Depth) -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-pin" id="hero-pin">
+        <div class="hero-copy">
+          <p class="hero-kicker" id="hero-kicker">DigiSOP 2.0</p>
+          <h1 class="hero-title" id="hero-title"><span class="title-seg">每一道工序，</span><span class="title-seg">皆清晰可验。</span></h1>
+          <p class="hero-subtitle">面向产线工控机的离线视觉 SOP 合规检测软件。</p>
+          <div class="hero-actions">
+            <a class="btn-pill btn-pill-blue" id="hero-primary-cta" href="#download">下载 macOS 版</a>
+            <a class="btn-text-link" id="hero-platforms-link" href="#download">其他平台与校验 ›</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <img
+            class="hero-photo"
+            id="hero-photo"
+            src="assets/mechanical.webp"
+            alt=""
+            width="1024"
+            height="1024"
+            fetchpriority="high"
+          />
+        </div>
+
+        <p class="hero-footnote" id="hero-footnote">
+          v2.1.1.1119 &nbsp;·&nbsp; macOS Apple Silicon / Windows x64 &nbsp;·&nbsp; 断网本地运行
+        </p>
+      </div>
+    </section>
+
+    <!-- SECTION 2 · QUIET MANIFESTO (Scroll-Driven Line Illumination) -->
+    <section class="manifesto" id="manifesto" aria-label="核心理念">
+      <div class="container manifesto-inner">
+        <p class="manifesto-line" data-illuminate>不写一行代码。</p>
+        <p class="manifesto-line" data-illuminate>不连一丝外网。</p>
+        <p class="manifesto-line" data-illuminate>每一帧，都有据可查。</p>
+      </div>
+    </section>
+
+    <!-- SECTION 3 · INDUSTRY SOP VALUE + LOOPING DARK-STUDIO PRODUCTION LINE FILM -->
+    <section class="why-sop" id="why-sop" aria-labelledby="why-sop-title">
+      <div class="container why-sop-inner">
+        <div class="why-sop-head">
+          <p class="section-kicker">从纸面 SOP 到视觉 SOP</p>
+          <h2 class="section-title why-sop-title" id="why-sop-title">
+            纸面 SOP 只管怎么教。<br />视觉 SOP 管住每件都做到。
+          </h2>
+          <p class="why-sop-lead">
+            离散制造的装配、锁付、插接与称重工位，标准作业程序（SOP）往往只挂在工位墙上。人眼会疲劳、新员工会漏步，等下游质检或客户发现时，整批返工成本已成定局。DigiSOP 用工位顶视工业相机，把静态工艺文档变成逐帧执行的光学合规节拍。
+          </p>
+        </div>
+
+        <!-- Seamless Looping Dark-Studio Production Line Video (Real Motion, Zero Fake Static Brackets) -->
+        <figure class="cinema-stage" id="panorama-stage">
+          <div class="cinema-media">
+            <video
+              class="cinema-video"
+              id="panorama-video"
+              autoplay
+              loop
+              muted
+              playsinline
+              preload="auto"
+              poster="assets/line-panorama.webp"
+              aria-label="多工位工业视觉 SOP 检测产线连续流转实景短片"
+            >
+              <source src="assets/line-conveyor.mp4" type="video/mp4" />
+            </video>
+            <button
+              class="video-toggle-btn"
+              type="button"
+              data-video-toggle="panorama-video"
+              aria-label="暂停产线短片"
+              aria-pressed="false"
+            >
+              暂停
+            </button>
+          </div>
+          <figcaption class="cinema-beats" aria-label="产线三工位视觉闭环">
+            <div class="cinema-beat">
+              <span class="cinema-beat-idx">工位 01</span>
+              <span class="cinema-beat-text">工件滑入顶视视野 · 空满循环自动起拍并拉正偏斜</span>
+            </div>
+            <div class="cinema-beat">
+              <span class="cinema-beat-idx">工位 02</span>
+              <span class="cinema-beat-text">区域状态、目标计数与仪表读数逐帧稳态核验</span>
+            </div>
+            <div class="cinema-beat">
+              <span class="cinema-beat-idx">工位 03</span>
+              <span class="cinema-beat-text">合格绿灯计件放行 · 异常当站红闪蜂鸣拦截留痕</span>
+            </div>
+          </figcaption>
+        </figure>
+
+        <!-- Minimal Contrast: Traditional SOP vs Visual SOP -->
+        <div class="sop-compare" data-reveal-group>
+          <div class="compare-col compare-col-muted" data-reveal>
+            <p class="compare-eyebrow">传统人工 SOP</p>
+            <ul class="compare-list">
+              <li>作业指导书贴在工位旁，执行全靠记忆与自觉</li>
+              <li>依赖老师傅经验抽检，漏锁、错序难在当站发现</li>
+              <li>异常流出后整批返工，客诉溯源缺少过程画面</li>
+            </ul>
+          </div>
+          <div class="compare-col compare-col-active" data-reveal>
+            <p class="compare-eyebrow">DigiSOP 视觉 SOP</p>
+            <ul class="compare-list">
+              <li>顶视相机逐帧核验，每道工序完成态清晰可见</li>
+              <li>屏幕实时指引当前步骤，新人上岗按节拍零摸索</li>
+              <li>异常即刻声光拦停，每件产品留存完整证据帧</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Three Quiet Value Pillars -->
+        <div class="value-trio" data-reveal-group>
+          <article class="value-item" data-reveal>
+            <h3 class="value-title">当站防呆零流出</h3>
+            <p class="value-text">漏装、错序、少件、读数超差在工件离开本工位前即刻触发声光提醒，把不良拦截在源头。</p>
+          </article>
+          <article class="value-item" data-reveal>
+            <h3 class="value-title">老师傅经验标准化</h3>
+            <p class="value-text">把依赖手感和眼力的核验标准沉淀为可复制的视觉配方，跨班组、跨工位一键同步上线。</p>
+          </article>
+          <article class="value-item" data-reveal>
+            <h3 class="value-title">逐件全帧可追溯</h3>
+            <p class="value-text">自动按作业周期归档每一步关键帧、判定结论与产出计数，客诉排查一秒定位当时现场。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4 · 60FPS INTERACTIVE LIVE OPTICAL WORKBENCH (Real-Time Simulation + Fault Injection) -->
+    <section class="workbench-sec" id="live-workbench" aria-labelledby="workbench-title">
+      <div class="container workbench-sec-inner">
+        <div class="section-head workbench-head">
+          <p class="section-kicker">实时检测交互演练</p>
+          <h2 class="section-title" id="workbench-title">亲手触发异常，看软件如何当站拦截。</h2>
+          <p class="workbench-sub">
+            直接按 DigiSOP 桌面端「实时检测工作台」还原：切换三大典型制造工况，实时观察偏斜纠偏、21 点手部骨骼抗遮挡波形、齐套计数与 RS&#8209;485 声光联锁。
+          </p>
+        </div>
+
+        <!-- Interactive Machined Precision V2.1 Desktop Window -->
+        <div class="wb-shell" id="live-workbench-app">
+          <!-- Desktop App Window Chrome + Scenario Tabs -->
+          <div class="wb-topbar">
+            <div class="wb-win-left">
+              <div class="wb-traffic" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="wb-app-tag">DigiSOP · 实时检测工作台</span>
+            </div>
+
+            <div class="wb-scenario-tabs" role="tablist" aria-label="选择实时仿真工况">
+              <button class="wb-tab is-active" type="button" role="tab" aria-selected="true" data-wb-scenario="pcb">
+                <span class="tab-full">3C PCB 偏斜锁付</span>
+                <span class="tab-short">3C PCB</span>
+              </button>
+              <button class="wb-tab" type="button" role="tab" aria-selected="false" data-wb-scenario="weigh">
+                <span class="tab-full">食品称重 · 抗手遮挡</span>
+                <span class="tab-short">食品称重</span>
+              </button>
+              <button class="wb-tab" type="button" role="tab" aria-selected="false" data-wb-scenario="packing">
+                <span class="tab-full">礼盒齐套计数</span>
+                <span class="tab-short">礼盒齐套</span>
+              </button>
+            </div>
+
+            <div class="wb-live-pill" aria-hidden="true">
+              <span class="wb-live-dot"></span>
+              <span>LIVE 60 FPS</span>
+            </div>
+          </div>
+
+          <!-- Interactive Action Strip (Fault Injection + Hand Occlusion + Pause) -->
+          <div class="wb-toolbar">
+            <div class="wb-recipe-meta">
+              <strong class="wb-recipe-title" id="wb-recipe-title">PCB 屏蔽罩与 6 孔按序锁付</strong>
+              <span class="wb-recipe-badge" id="wb-recipe-badge">v3 · 严格按序</span>
+              <span class="wb-camera-meta" id="wb-camera-meta">海康 MV-CH250-90UC · 28 ms</span>
+            </div>
+            <div class="wb-controls">
+              <button class="wb-ctrl-btn wb-ctrl-warn" id="wb-alt-btn" type="button" hidden>
+                手部遮挡演练
+              </button>
+              <button class="wb-ctrl-btn wb-ctrl-err" id="wb-fault-btn" type="button">
+                注入错序 / 漏锁
+              </button>
+              <button class="wb-ctrl-btn wb-ctrl-ghost" id="wb-pause-btn" type="button">
+                暂停画面
+              </button>
+            </div>
+          </div>
+
+          <!-- Main 2-Column Instrument Body (Live 60fps Canvas + Synchronized Step/KPI Sidebar) -->
+          <div class="wb-body">
+            <div class="wb-viewport">
+              <canvas id="wb-canvas" aria-label="DigiSOP 实时视觉检测仿真画面"></canvas>
+            </div>
+
+            <aside class="wb-sidebar" aria-live="polite">
+              <!-- Live Verdict Card -->
+              <div class="wb-verdict-box">
+                <div class="wb-verdict-row">
+                  <span class="wb-section-lbl">当前周期结论</span>
+                  <span class="wb-verdict-pill is-running" id="wb-verdict-pill">RUNNING</span>
+                </div>
+                <p class="wb-verdict-detail" id="wb-verdict-detail">空满循环监测工件滑入治具</p>
+                <div class="wb-andon-row">
+                  <span class="wb-andon-dot is-idle" id="wb-andon-dot" aria-hidden="true"></span>
+                  <span class="wb-andon-label" id="wb-andon-label">RS-485 待机监控中</span>
+                </div>
+              </div>
+
+              <!-- Real-Time Step Sequence -->
+              <div class="wb-steps-wrap">
+                <span class="wb-section-lbl">检测步骤队列</span>
+                <ol class="wb-step-list" id="wb-step-list">
+                  <!-- Populated live by workbench.js -->
+                </ol>
+              </div>
+
+              <!-- Live Tabular-Nums Shift KPIs -->
+              <div class="wb-kpi-grid">
+                <div class="wb-kpi">
+                  <span class="wb-kpi-lbl">已检周期</span>
+                  <strong class="wb-kpi-val" id="wb-kpi-cycles">142</strong>
+                </div>
+                <div class="wb-kpi">
+                  <span class="wb-kpi-lbl">通过率</span>
+                  <strong class="wb-kpi-val is-ok" id="wb-kpi-rate">97.9%</strong>
+                </div>
+                <div class="wb-kpi">
+                  <span class="wb-kpi-lbl">合格产出</span>
+                  <strong class="wb-kpi-val" id="wb-kpi-output">139 块</strong>
+                </div>
+              </div>
+            </aside>
+          </div>
+
+          <!-- Bottom Live Per-Piece Cycle Evidence Strip -->
+          <div class="wb-footer">
+            <span class="wb-section-lbl wb-footer-lbl">逐件周期证据归档（实时写入）</span>
+            <div class="wb-filmstrip" id="wb-filmstrip" aria-live="polite">
+              <!-- Live evidence cards populated by workbench.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5 · REAL DIGISOP DESKTOP SOFTWARE SHOWCASE (Desensitized 1440x900 Real UI Captures) -->
+    <section class="software-ui" id="software-ui" aria-labelledby="software-ui-title">
+      <div class="container software-ui-inner">
+        <div class="software-ui-top">
+          <div class="software-ui-head">
+            <p class="section-kicker">真实软件界面</p>
+            <h2 class="section-title" id="software-ui-title">不写一行代码，画框即上线。</h2>
+            <p class="software-ui-sub">
+              以下为 DigiSOP 桌面端「配方编排工作台 V3」真实界面（已做隐私脱敏）：拖框划定检测区域、配置三色声光规则、一键查看编译后的执行拓扑与草稿试跑报告。
+            </p>
+          </div>
+
+          <div class="line-tabs ui-tabs" id="ui-tabs" role="tablist" aria-label="切换 DigiSOP 真实软件模块">
+            <span class="line-indicator" id="ui-indicator" aria-hidden="true"></span>
+            <button class="line-tab is-active" type="button" role="tab" aria-selected="true" data-ui-tab="0">空间画布与参数</button>
+            <button class="line-tab" type="button" role="tab" aria-selected="false" data-ui-tab="1">RS&#8209;485 声光联锁</button>
+            <button class="line-tab" type="button" role="tab" aria-selected="false" data-ui-tab="2">DAG 执行拓扑图</button>
+            <button class="line-tab" type="button" role="tab" aria-selected="false" data-ui-tab="3">草稿试跑与追溯</button>
+          </div>
+        </div>
+
+        <div class="ui-showcase-frame">
+          <div class="ui-shot-stage">
+            <img class="ui-shot is-active" data-ui-shot="0" src="assets/ui-studio-weigh.webp" alt="DigiSOP 配方工作台 V3 真实界面：4 阶段流水线与空间 ROI 标定画布" width="1440" height="900" />
+            <img class="ui-shot" data-ui-shot="1" src="assets/ui-studio-alarm.webp" alt="DigiSOP 判定与联动真实界面：产出计件与 3 组 RS-485 声光灯塔规则" width="1440" height="900" />
+            <img class="ui-shot" data-ui-shot="2" src="assets/ui-studio-dag.webp" alt="DigiSOP 编译执行拓扑图真实界面：有向无环图数据流与多分支输出" width="1440" height="900" />
+            <img class="ui-shot" data-ui-shot="3" src="assets/ui-studio-dryrun.webp" alt="DigiSOP 草稿试跑验证真实界面：总周期、单帧 28ms 耗时与逐件 PASS/FAIL 证据明细" width="1440" height="900" />
+          </div>
+          <div class="ui-caption-bar" aria-live="polite">
+            <strong class="ui-cap-title" id="ui-cap-title">四阶段流水线 + 空间画布直拖 ROI</strong>
+            <span class="ui-cap-desc" id="ui-cap-desc">无需理解底层算法连线，现场工程师直接在实时画面上拖框标定触发区与检测步骤，开启「测当前帧」即可验证读数与置信度。</span>
+          </div>
+        </div>
+
+        <!-- 4 Crisp Engineering Pillars (Hairline Editorial Grid, Zero Cartoon SVG) -->
+        <div class="eng-strip" data-reveal-group>
+          <article class="eng-col" data-reveal>
+            <h3 class="eng-title">四种原子视觉引擎</h3>
+            <p class="eng-text">区域状态演变、目标检测与数量区间、7 段数码管读数（含 21 点手部骨骼防遮挡）及 ORB 特征基准定位。</p>
+          </article>
+          <article class="eng-col" data-reveal>
+            <h3 class="eng-title">采图到训练本机闭环</h3>
+            <p class="eng-text">内置智能变化抽帧、数字键连续批标与本地模型训练；遇到现场反光难例一键回流样本库持续迭代。</p>
+          </article>
+          <article class="eng-col" data-reveal>
+            <h3 class="eng-title">版本冻结与试跑留痕</h3>
+            <p class="eng-text">草稿试跑通过后一键锁版发布，运行记录永久绑定当时模型与配方快照，历史追溯永不漂移。</p>
+          </article>
+          <article class="eng-col" data-reveal>
+            <h3 class="eng-title">高分相机低延迟链路</h3>
+            <p class="eng-text">实测海康 26MP（5120×5120）相机整数倍降采样预览仅约 3 ms，保障多步骤实时检出不卡顿。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6 · SIX INDUSTRY PRODUCTION CASES (Includes Live Assembly Video on Case 5) -->
+    <section class="stations" id="cases" aria-labelledby="cases-title">
+      <div class="container stations-inner">
+        <div class="stations-top">
+          <div>
+            <p class="section-kicker">行业案例</p>
+            <h2 class="section-title" id="cases-title">六大制造场景，落地即见效。</h2>
+          </div>
+
+          <div class="line-tabs" id="station-tabs" role="tablist" aria-label="选择制造行业案例">
+            <span class="line-indicator" id="station-indicator" aria-hidden="true"></span>
+            <button class="line-tab is-active" type="button" role="tab" aria-selected="true" data-station="0">3C 电子锁付</button>
+            <button class="line-tab" type="button" role="tab" aria-selected="false" data-station="1">食品称重计数</button>
+            <button class="line-tab" type="button" role="tab" aria-selected="false" data-station="2">汽车线束插接</button>
+            <button class="line-tab" type="button" role="tab" aria-selected="false" data-station="3">消费品装箱</button>
+            <button class="line-tab" type="button" role="tab" aria-selected="false" data-station="4">新能源铜排装配</button>
+            <button class="line-tab" type="button" role="tab" aria-selected="false" data-station="5">电芯模组防错</button>
+          </div>
+        </div>
+
+        <div class="station-stage">
+          <div class="station-frame">
+            <div class="station-media">
+              <img class="station-img is-active" data-station-img="0" src="assets/fastening.webp" alt="3C 电子 PCB 屏蔽罩与按序锁付工位实景" width="1024" height="1024" />
+              <img class="station-img is-wide" data-station-img="1" src="assets/case-weighing.webp" alt="食品日化罐装产线视觉称重计数工位实景" width="1440" height="810" />
+              <img class="station-img" data-station-img="2" src="assets/harness.webp" alt="汽车零部件工业线束多端子插接工位实景" width="1024" height="1024" />
+              <img class="station-img" data-station-img="3" src="assets/packing.webp" alt="消费品礼盒成品装箱齐套防漏放工位实景" width="1024" height="1024" />
+              <!-- Case 4 (index 4): Real looping Seedance 2.5 assembly motion clip! -->
+              <video
+                class="station-img station-video is-wide"
+                data-station-img="4"
+                id="case-assembly-video"
+                autoplay
+                loop
+                muted
+                playsinline
+                preload="metadata"
+                poster="assets/case-battery.webp"
+                aria-label="新能源电控铜排压合装配与撤手确认实景短片"
+              >
+                <source src="assets/assembly-live.mp4" type="video/mp4" />
+              </video>
+              <img class="station-img is-wide" data-station-img="5" src="assets/case-ev-pack.webp" alt="新能源方形电芯模组与铜排母线视觉防错工位实景" width="1440" height="810" />
+            </div>
+
+            <div class="case-hud-pill" aria-hidden="true">
+              <span class="case-hud-dot"></span>
+              <span class="case-hud-text" id="case-hud-text">严格按序 · 屏蔽罩 + 6 孔位已稳态确认</span>
+            </div>
+          </div>
+
+          <div class="station-caption-row" aria-live="polite">
+            <p class="station-lead" id="station-lead">按严格顺序核验屏蔽罩扣合与每一颗螺钉落位，杜绝漏打与错序。</p>
+            <span class="station-tag" id="station-tag">空满循环 · 基准定位 · 严格按序</span>
+          </div>
+
+          <div class="case-brief" aria-live="polite">
+            <div class="case-brief-col">
+              <span class="case-brief-label">产线痛点</span>
+              <p class="case-brief-text" id="case-pain">主板屏蔽罩贴合后仍有 6 颗锁付孔位，人工高频作业易漏打或打错顺序，流入下道工序极难复检。</p>
+            </div>
+            <div class="case-brief-col">
+              <span class="case-brief-label">视觉核验方案</span>
+              <p class="case-brief-text" id="case-solution">空满循环自动起拍，特征定位自动拉正工件偏斜，7 组区域状态节点按严格顺序逐帧稳态确认。</p>
+            </div>
+            <div class="case-brief-col">
+              <span class="case-brief-label">现场价值</span>
+              <p class="case-brief-text" id="case-outcome">漏锁或顺序颠倒当站触发红灯蜂鸣拦截，合格自动计件 +1 块并归档整板全孔位证据帧。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7 · OFFLINE & HARDWARE PILLARS (Asymmetric Left-Headline Editorial Split) -->
+    <section class="architecture" id="architecture" aria-labelledby="arch-title">
+      <div class="container arch-split">
+        <div class="arch-intro">
+          <p class="section-kicker">工业级底座</p>
+          <h2 class="section-title" id="arch-title">为断网车间<br class="desktop-br" />而生。</h2>
+          <p class="arch-sub">不依赖云端算力，不改变产线原有网络隔离策略，装机即可投入连续值守。</p>
+        </div>
+
+        <div class="pillar-stack">
+          <article class="pillar-row" data-reveal>
+            <h3 class="pillar-title">直连主流工业相机</h3>
+            <p class="pillar-text">
+              原生支持海康 USB3 / GigE（已验证 26MP 机型，曝光增益硬件直调）、大华网络摄像机零 SDK 低延迟拉流与补光控制、通用 RTSP / USB 与 iPhone 连续互通。
+            </p>
+          </article>
+
+          <article class="pillar-row" data-reveal>
+            <h3 class="pillar-title">100% 本地离线运行</h3>
+            <p class="pillar-text">
+              C++17 原生加固核心与 Ed25519 硬件指纹离线授权，支持 NVIDIA CUDA 与 Apple Silicon 本地加速，所有图像与追溯记录仅留存工控机本地。
+            </p>
+          </article>
+
+          <article class="pillar-row" data-reveal>
+            <h3 class="pillar-title">签名增量热更新</h3>
+            <p class="pillar-text">
+              安装包均附 Ed25519 签名与 SHA-256 流式校验，同环境升级仅约 8–30 MB，异常自动回滚，断网工控机亦支持 U 盘离线包导入。
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8 · MINIMAL DOWNLOAD CENTER (Sculptural Icon + Live GitHub Releases) -->
+    <section class="download" id="download" aria-labelledby="download-title">
+      <div class="container download-inner">
+        <img
+          class="download-icon"
+          src="assets/digisop-icon.webp"
+          alt="DigiSOP 应用图标"
+          width="96"
+          height="96"
+        />
+        <h2 class="download-title" id="download-title">获取 DigiSOP</h2>
+        <p class="download-version" id="download-version">v2.1.1.1119 &nbsp;·&nbsp; 2026-12-25 官方签发</p>
+
+        <div class="pill-bar-wrap download-switcher-wrap">
+          <div class="pill-bar" id="platform-tabs" role="tablist" aria-label="选择操作系统平台">
+            <span class="pill-indicator" id="platform-indicator" aria-hidden="true"></span>
+            <button class="pill-tab is-active" type="button" role="tab" aria-selected="true" data-platform="macos-arm64">
+              <span class="tab-full">macOS Apple Silicon</span>
+              <span class="tab-short">macOS</span>
+            </button>
+            <button class="pill-tab" type="button" role="tab" aria-selected="false" data-platform="windows-x64-cuda">
+              <span class="tab-full">Windows CUDA</span>
+              <span class="tab-short">Win CUDA</span>
+            </button>
+            <button class="pill-tab" type="button" role="tab" aria-selected="false" data-platform="windows-x64-cpu">
+              <span class="tab-full">Windows CPU</span>
+              <span class="tab-short">Win CPU</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="download-surface" aria-live="polite">
+          <div class="dl-head">
+            <h3 class="dl-plat-name" id="dl-plat-name">macOS Apple Silicon</h3>
+            <span class="dl-meta-pill" id="dl-meta-pill">v2.1.1.1119 · 官方签发</span>
+          </div>
+          <p class="dl-arch" id="dl-arch">macOS 14+ · M1 / M2 / M3 / M4 原生</p>
+          <p class="dl-summary" id="dl-summary">内置海康 MVS 运行框架与 iPhone 连续互通相机支持，拖入「应用程序」即可运行。</p>
+
+          <div class="dl-slices" id="dl-slices" hidden></div>
+
+          <div class="dl-actions">
+            <a class="btn-pill btn-pill-blue btn-pill-lg" id="dl-primary-btn" href="#download">
+              下载 macOS 版 (.dmg)
+            </a>
+            <button class="btn-text-link" id="dl-verify-btn" type="button">
+              查看 SHA-256 校验与离线说明 ›
+            </button>
+          </div>
+
+          <p class="dl-sync-note" id="dl-sync-note" hidden></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Quiet Apple Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/digiwin-logo.png" alt="鼎捷数智" width="82" height="15" loading="lazy" />
+        <span>DigiSOP 工业视觉合规检测平台</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/ph1bo/DigiSOP-Releases/releases" target="_blank" rel="noopener noreferrer">GitHub Releases</a>
+        <button class="footer-link-btn" id="footer-verify-btn" type="button">离线部署与验签</button>
+        <span class="footer-copy">© DigiwinSoft</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Minimal Accessible Verification & Offline Guide Modal -->
+  <div class="modal-backdrop" id="verify-modal" hidden>
+    <div
+      class="modal-dialog"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+    >
+      <div class="modal-head">
+        <div>
+          <p class="modal-kicker" id="modal-kicker">v2.1.1.1119 · Ed25519 官方签发</p>
+          <h2 class="modal-title" id="modal-title">安装包校验与离线部署说明</h2>
+        </div>
+        <button class="modal-close" id="modal-close" type="button" aria-label="关闭弹窗">×</button>
+      </div>
+
+      <div class="modal-body" id="modal-body"></div>
+
+      <div class="modal-foot">
+        <button class="btn-pill btn-pill-ghost" id="modal-export-txt" type="button">导出 U 盘装机清单 (.txt)</button>
+        <button class="btn-pill btn-pill-blue" id="modal-copy-cmd" type="button">复制校验命令</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quiet Action Feedback Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="vendor/gsap.min.js" defer></script>
+  <script src="vendor/ScrollTrigger.min.js" defer></script>
+  <script src="releases-fallback.js" defer></script>
+  <script src="workbench.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
