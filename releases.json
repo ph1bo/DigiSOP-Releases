@@ -2,10 +2,10 @@
   "schema": 2,
   "repo": "ph1bo/DigiSOP-Releases",
   "releasesUrl": "https://github.com/ph1bo/DigiSOP-Releases/releases",
-  "version": "2.1.1.1120",
-  "tag": "v2.1.1.1120",
-  "publishedAt": "2026-12-25",
-  "notes": "DigiSOP v2.1.1.1120：优化 AI 预标注动效与视觉思考模型出框能力——以四色流转高斯内光晕与对角微粒波替换旧闪光线扫（覆盖缩略图与主画布）；将 VLM 预标注 max_tokens 提至 20K（20480）并将目标检测超时下限提至 120s，补齐 HTTP 400 上限自动降档与思考截断报错提示。",
+  "version": "2.1.1.1121",
+  "tag": "v2.1.1.1121",
+  "publishedAt": "2026-12-26",
+  "notes": "DigiSOP v2.1.1.1121：修复 Windows 15.6ms 粗糙时钟导致 RTSP 正常帧误判重复与虚假跳帧（source_skipped）；RTSP 默认改用低延迟 FFmpeg 软解消除海康/大华 Main Profile 码流在 CUVID 下每 2 秒 400ms 停顿及追踪器软重置闪现；优化多路 CUDA 攒批高精度计时与前端多工位画面离屏预解码防闪烁。",
   "source": "same-origin-releases",
   "syncError": false,
   "platforms": {
@@ -56,8 +56,8 @@
         "离线安装包内置 VC++ 2015–2022、WebView2 与海康 MVS 运行库，按 ≤ 1.5 GiB 分卷（.exe + .bin）置于同目录安装。"
       ],
       "available": true,
-      "version": "2.1.1.1120",
-      "tag": "v2.1.1.1120",
+      "version": "2.1.1.1121",
+      "tag": "v2.1.1.1121",
       "installerVersion": "2.1.1.1113",
       "installerTag": "v2.1.1.1113",
       "bootstrapper": {
@@ -100,12 +100,12 @@
       ],
       "totalSize": 5314844999,
       "patch": {
-        "filename": "DigiSOP-2.1.1.1120-windows-x64-cuda-patch.zip",
-        "url": "https://github.com/ph1bo/DigiSOP-Releases/releases/download/v2.1.1.1120/DigiSOP-2.1.1.1120-windows-x64-cuda-patch.zip",
-        "size": 10926777,
-        "sha256": "5a3d1acd9d57a66297c2c85fecc1c88ad4ad40acec067844b24200cd97b204ee",
-        "version": "2.1.1.1120",
-        "tag": "v2.1.1.1120"
+        "filename": "DigiSOP-2.1.1.1121-windows-x64-cuda-patch.zip",
+        "url": "https://github.com/ph1bo/DigiSOP-Releases/releases/download/v2.1.1.1121/DigiSOP-2.1.1.1121-windows-x64-cuda-patch.zip",
+        "size": 10970893,
+        "sha256": "01fc87fce99c6da0b9e9a24e1e262a4cadfb11ab6d346cd95d28421c53c269cf",
+        "version": "2.1.1.1121",
+        "tag": "v2.1.1.1121"
       }
     },
     "windows-x64-cpu": {
