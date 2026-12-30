@@ -2,10 +2,10 @@
   "schema": 2,
   "repo": "ph1bo/DigiSOP-Releases",
   "releasesUrl": "https://github.com/ph1bo/DigiSOP-Releases/releases",
-  "version": "2.2.0.1001",
-  "tag": "v2.2.0.1001",
+  "version": "2.2.0.1004",
+  "tag": "v2.2.0.1004",
   "publishedAt": "2026-12-30",
-  "notes": "DigiSOP v2.2.0.1001：升级多工位 5 组常驻推理进程池与按负载/模型亲和调度，将实时预览、异常证据预录与计件证据图生成全部异步解耦出检测线程；新增按相机启用与继承的 NVDEC 硬解、CUDA 预处理及显存直传加速（异常自动同帧回退）；新增工位拖拽排序、运行追溯批量管理与实时录制配置；修复鬼影追踪、斜向 ROI 稳态收敛及页面卸载时相机 MJPEG 连接未及时释放等问题。",
+  "notes": "DigiSOP v2.2.0.1004：支持自定义多时段与跨夜班次，空档自动停止检测和录像并保持正常预览，开班仅恢复因排班暂停的工位；新增工位小时产量明细、基准区域跟随和运行守护设置；优化多工位推理、预览与证据加载，修复班次计件同步和后台服务重启问题。",
   "source": "same-origin-releases",
   "syncError": false,
   "platforms": {
@@ -56,56 +56,56 @@
         "离线安装包内置 VC++ 2015–2022、WebView2 与海康 MVS 运行库，按 ≤ 1.5 GiB 分卷（.exe + .bin）置于同目录安装。"
       ],
       "available": true,
-      "version": "2.2.0.1001",
-      "tag": "v2.2.0.1001",
-      "installerVersion": "2.1.1.1113",
-      "installerTag": "v2.1.1.1113",
+      "version": "2.2.0.1004",
+      "tag": "v2.2.0.1004",
+      "installerVersion": "2.2.0.1004",
+      "installerTag": "v2.2.0.1004",
       "bootstrapper": {
-        "filename": "DigiSOP-2.1.1.1113-Windows-x64-CUDA-Installer.exe",
-        "url": "https://github.com/ph1bo/DigiSOP-Releases/releases/download/v2.1.1.1113/DigiSOP-2.1.1.1113-Windows-x64-CUDA-Installer.exe",
-        "size": 2245253,
-        "sha256": "e1a3b750ac0d93a0feecef5670d978f5ea6e445ba91901de174f0db01dda6c9f"
+        "filename": "DigiSOP-2.2.0.1004-Windows-x64-CUDA-Installer.exe",
+        "url": "https://github.com/ph1bo/DigiSOP-Releases/releases/download/v2.2.0.1004/DigiSOP-2.2.0.1004-Windows-x64-CUDA-Installer.exe",
+        "size": 2245287,
+        "sha256": "25ed77f8b8acf68e6a30d219e51ae815a4872c9891581197680eabafceebbf21"
       },
       "files": [
         {
-          "filename": "DigiSOP-2.1.1.1113-Windows-x64-CUDA-Setup.exe",
-          "url": "https://github.com/ph1bo/DigiSOP-Releases/releases/download/v2.1.1.1113/DigiSOP-2.1.1.1113-Windows-x64-CUDA-Setup.exe",
-          "size": 2668490,
-          "sha256": "d4c9d97c32e994e830e16d34e51b63125c23a7d7f4241d8b6384fa652b98c404"
+          "filename": "DigiSOP-2.2.0.1004-Windows-x64-CUDA-Setup.exe",
+          "url": "https://github.com/ph1bo/DigiSOP-Releases/releases/download/v2.2.0.1004/DigiSOP-2.2.0.1004-Windows-x64-CUDA-Setup.exe",
+          "size": 2669430,
+          "sha256": "8ba1fabc6d54131ca1ed3b0a1cab7a49560ff1d361b5cffc85f406f92aa8a972"
         },
         {
-          "filename": "DigiSOP-2.1.1.1113-Windows-x64-CUDA-Setup-1.bin",
-          "url": "https://github.com/ph1bo/DigiSOP-Releases/releases/download/v2.1.1.1113/DigiSOP-2.1.1.1113-Windows-x64-CUDA-Setup-1.bin",
-          "size": 1497331456,
-          "sha256": "97a8ece961319256cfdcb26a5dd697cdf2105ffb88c3440ce27812b22b12a07d"
+          "filename": "DigiSOP-2.2.0.1004-Windows-x64-CUDA-Setup-1.bin",
+          "url": "https://github.com/ph1bo/DigiSOP-Releases/releases/download/v2.2.0.1004/DigiSOP-2.2.0.1004-Windows-x64-CUDA-Setup-1.bin",
+          "size": 1497330432,
+          "sha256": "fd113727a12a0c60066ffe8e90aae45f0ec62469f582fffcfbc897ac1d87acca"
         },
         {
-          "filename": "DigiSOP-2.1.1.1113-Windows-x64-CUDA-Setup-2.bin",
-          "url": "https://github.com/ph1bo/DigiSOP-Releases/releases/download/v2.1.1.1113/DigiSOP-2.1.1.1113-Windows-x64-CUDA-Setup-2.bin",
+          "filename": "DigiSOP-2.2.0.1004-Windows-x64-CUDA-Setup-2.bin",
+          "url": "https://github.com/ph1bo/DigiSOP-Releases/releases/download/v2.2.0.1004/DigiSOP-2.2.0.1004-Windows-x64-CUDA-Setup-2.bin",
           "size": 1500000000,
-          "sha256": "845e7f8ad32d3548e33e782e29f5f0d5d3766873b291fe50aa94ff0b7b376885"
+          "sha256": "05fb76e9524f762bd809b807f4258abb8d4ee711db42e6b6d328ef24905d33c4"
         },
         {
-          "filename": "DigiSOP-2.1.1.1113-Windows-x64-CUDA-Setup-3.bin",
-          "url": "https://github.com/ph1bo/DigiSOP-Releases/releases/download/v2.1.1.1113/DigiSOP-2.1.1.1113-Windows-x64-CUDA-Setup-3.bin",
+          "filename": "DigiSOP-2.2.0.1004-Windows-x64-CUDA-Setup-3.bin",
+          "url": "https://github.com/ph1bo/DigiSOP-Releases/releases/download/v2.2.0.1004/DigiSOP-2.2.0.1004-Windows-x64-CUDA-Setup-3.bin",
           "size": 1500000000,
-          "sha256": "e80c57c938f996aebbad50aadd1b77e9de5d0d3722c93ae9b7ac88549babb848"
+          "sha256": "2725db498f0456cf1d3b3f0f915de2e3ef9ee994636e26150ab209bef535a22e"
         },
         {
-          "filename": "DigiSOP-2.1.1.1113-Windows-x64-CUDA-Setup-4.bin",
-          "url": "https://github.com/ph1bo/DigiSOP-Releases/releases/download/v2.1.1.1113/DigiSOP-2.1.1.1113-Windows-x64-CUDA-Setup-4.bin",
-          "size": 814845053,
-          "sha256": "a7d95b4c2e475be8c34ac57a3f5df28cb1132e608a72de5d1c078ee02256fb8e"
+          "filename": "DigiSOP-2.2.0.1004-Windows-x64-CUDA-Setup-4.bin",
+          "url": "https://github.com/ph1bo/DigiSOP-Releases/releases/download/v2.2.0.1004/DigiSOP-2.2.0.1004-Windows-x64-CUDA-Setup-4.bin",
+          "size": 816629124,
+          "sha256": "36aa6dfc7002fa4a89ac1698a9264e56ac7c2a8e40933426b3955b078d684ef4"
         }
       ],
-      "totalSize": 5314844999,
+      "totalSize": 5316628986,
       "patch": {
-        "filename": "DigiSOP-2.2.0.1001-windows-x64-cuda-patch.zip",
-        "url": "https://github.com/ph1bo/DigiSOP-Releases/releases/download/v2.2.0.1001/DigiSOP-2.2.0.1001-windows-x64-cuda-patch.zip",
-        "size": 12109628,
-        "sha256": "3b8b8555998f9aff95eb92af4efce9c08ce20dd4578e3658fda53f42f25b9a3a",
-        "version": "2.2.0.1001",
-        "tag": "v2.2.0.1001"
+        "filename": "DigiSOP-2.2.0.1004-windows-x64-cuda-patch.zip",
+        "url": "https://github.com/ph1bo/DigiSOP-Releases/releases/download/v2.2.0.1004/DigiSOP-2.2.0.1004-windows-x64-cuda-patch.zip",
+        "size": 12733064,
+        "sha256": "52e8404bb8374e0887d90b810ecfae3d4360cb4f56255166bec46c537605810d",
+        "version": "2.2.0.1004",
+        "tag": "v2.2.0.1004"
       }
     },
     "windows-x64-cpu": {
