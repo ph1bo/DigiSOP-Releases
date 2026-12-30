@@ -2,10 +2,10 @@
   "schema": 2,
   "repo": "ph1bo/DigiSOP-Releases",
   "releasesUrl": "https://github.com/ph1bo/DigiSOP-Releases/releases",
-  "version": "2.2.0.1000",
-  "tag": "v2.2.0.1000",
-  "publishedAt": "2026-12-28",
-  "notes": "- 本版本底层运行环境（`windows-x64-cuda-py312-a1a143ee5632`）未变更，已安装的 DigiSOP 客户端直接打开 **「授权管理 → 软件更新 → 检查更新」** 即可自动完成约 8 MB 增量升级并重启；",
+  "version": "2.2.0.1001",
+  "tag": "v2.2.0.1001",
+  "publishedAt": "2026-12-30",
+  "notes": "DigiSOP v2.2.0.1001：升级多工位 5 组常驻推理进程池与按负载/模型亲和调度，将实时预览、异常证据预录与计件证据图生成全部异步解耦出检测线程；新增按相机启用与继承的 NVDEC 硬解、CUDA 预处理及显存直传加速（异常自动同帧回退）；新增工位拖拽排序、运行追溯批量管理与实时录制配置；修复鬼影追踪、斜向 ROI 稳态收敛及页面卸载时相机 MJPEG 连接未及时释放等问题。",
   "source": "same-origin-releases",
   "syncError": false,
   "platforms": {
@@ -56,8 +56,8 @@
         "离线安装包内置 VC++ 2015–2022、WebView2 与海康 MVS 运行库，按 ≤ 1.5 GiB 分卷（.exe + .bin）置于同目录安装。"
       ],
       "available": true,
-      "version": "2.2.0.1000",
-      "tag": "v2.2.0.1000",
+      "version": "2.2.0.1001",
+      "tag": "v2.2.0.1001",
       "installerVersion": "2.1.1.1113",
       "installerTag": "v2.1.1.1113",
       "bootstrapper": {
@@ -100,12 +100,12 @@
       ],
       "totalSize": 5314844999,
       "patch": {
-        "filename": "DigiSOP-2.2.0.1000-windows-x64-cuda-patch.zip",
-        "url": "https://github.com/ph1bo/DigiSOP-Releases/releases/download/v2.2.0.1000/DigiSOP-2.2.0.1000-windows-x64-cuda-patch.zip",
-        "size": 11620016,
-        "sha256": "2db2619103a90637af72e0b00a4b42b43f6ff1b50cfd613c06a18315fc8fba25",
-        "version": "2.2.0.1000",
-        "tag": "v2.2.0.1000"
+        "filename": "DigiSOP-2.2.0.1001-windows-x64-cuda-patch.zip",
+        "url": "https://github.com/ph1bo/DigiSOP-Releases/releases/download/v2.2.0.1001/DigiSOP-2.2.0.1001-windows-x64-cuda-patch.zip",
+        "size": 12109628,
+        "sha256": "3b8b8555998f9aff95eb92af4efce9c08ce20dd4578e3658fda53f42f25b9a3a",
+        "version": "2.2.0.1001",
+        "tag": "v2.2.0.1001"
       }
     },
     "windows-x64-cpu": {
